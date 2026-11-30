@@ -1,0 +1,15 @@
+Invalid user invalidsentry from 127.0.0.1 port 41526
+pam_unix(sshd:auth): check pass; user unknown
+pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Failed password for invalid user invalidsentry from 127.0.0.1 port 41526 ssh2
+Connection closed by invalid user invalidsentry 127.0.0.1 port 41526 [preauth]
+Invalid user invalidsentry from 127.0.0.1 port 34870
+pam_unix(sshd:auth): check pass; user unknown
+pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Failed password for invalid user invalidsentry from 127.0.0.1 port 34870 ssh2
+Connection closed by invalid user invalidsentry 127.0.0.1 port 34870 [preauth]
+Invalid user invalidsentry from 127.0.0.1 port 47894
+pam_unix(sshd:auth): check pass; user unknown
+pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1
+Failed password for invalid user invalidsentry from 127.0.0.1 port 47894 ssh2
+Connection closed by invalid user invalidsentry 127.0.0.1 port 47894 [preauth]

@@ -1,0 +1,4 @@
+2026-11-24 01:32:39 | LOGIN ALERT (demo) | IP: 192.0.2.10 | Failed attempts: 4 | Action: flagged
+2026-11-24 01:33:06 | FILE ALERT | monitored/file1.txt | Action: change recorded
+2026-11-24 01:34:40 | LOGIN ALERT (demo) | IP: 192.0.2.10 | Failed attempts: 8 | Action: flagged
+2026-11-24 01:44:07 | LOGIN ALERT (real) | IP: 127.0.0.1 | Failed attempts: 3 | Action: flagged
